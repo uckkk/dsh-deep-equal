@@ -1,0 +1,3 @@
+- insert:
+    - id: deep-equal
+      name: 'dsh-deep-equal'
